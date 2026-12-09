@@ -1,0 +1,17 @@
+ultralytics
+torch
+torchvision
+opencv-python
+numpy
+pandas
+matplotlib
+tqdm
+transformers
+Pillow
+yt-dlp
+Flask
+Werkzeug
+torchmetrics
+pycocotools
+lap
+PyYAML
